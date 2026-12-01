@@ -3803,7 +3803,7 @@ function animateLoop(timestamp = performance.now()) {
 
   const speed = sprinting ? 11.8 : 7.0;
   if (moving) {
-    const moveAngle = yaw + Math.atan2(-strafe, -forward);
+    const moveAngle = yaw + Math.atan2(strafe, -forward);
     const dx = Math.sin(moveAngle) * speed * dt;
     const dz = Math.cos(moveAngle) * speed * dt;
 
